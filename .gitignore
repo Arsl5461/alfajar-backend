@@ -1,0 +1,19 @@
+node_modules/
+npm-debug.log
+yarn.lock
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store  # macOS
+Thumbs.db  # Windows
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
